@@ -1,4 +1,4 @@
-## FTB- 3PTP
+# FTB- 3PTP
 
 **This is the first time a pack has been put together from the FTB team in this fashion, so pay close attention!**
 
