@@ -27,6 +27,7 @@ Current Dev Order:
 5. Chaka
 6. Putzaroo
 7. Brizzle
+8. DrasticDemise
 
 The Participants (Dev) list is subject to change as more join in on the project.
 
