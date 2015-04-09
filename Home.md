@@ -21,7 +21,7 @@ For those of you that have created or thought about creating a modpack, we hope 
 **Current Dev Order:**
 
 1. BeerCav
-2. Dungionmaster372
+2. **Dungeonmaster372**- Dev in possession now
 3. PaisleyPlayfully
 4. Gideonseymour
 5. Chaka
