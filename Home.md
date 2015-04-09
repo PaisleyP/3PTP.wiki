@@ -29,6 +29,6 @@ For those of you that have created or thought about creating a modpack, we hope 
 7. Brizzle
 8. DrasticDemise
 
-The Participants (Dev) list is subject to change as more join in on the project.
+_The Participants (Dev) list is subject to change as more join in on the project._
 
-Any and all of the participants are free to share in this discussion to keep everyone informed via post or reply.
+Any and all of the participants are free to share in this discussion to keep everyone informed via forum post or replies.
