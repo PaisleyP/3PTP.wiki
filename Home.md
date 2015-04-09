@@ -6,7 +6,7 @@
 
 Think of it this way, It's a run-on story.​
 
-What's that you say?
+_What's that you say?_
 
 Take for example, one person starts the story but only a small portion, lets say a sentence. Then it goes to the next person in line and they do the same. By the time you get to the end of the line the story pretty much writes itself, as long as the one who has the story tries to implement something that goes along with what's already been contributed. (That part is crucial as it will put itself together instead of all mix match like a handful of jelly beans).
 
